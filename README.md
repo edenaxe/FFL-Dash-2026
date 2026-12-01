@@ -3,7 +3,7 @@
 <br>
 
 ### Access the live dashboard [here](https://edenaxe.github.io/FFL-Dash-2026/Output/FFL_Dash.html)
-(Latest Update = Week 11, 11/25/2026)
+(Latest Update = Week 12, 12/01/2026)
 
 <br> 
 
